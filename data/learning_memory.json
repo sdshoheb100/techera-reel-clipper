@@ -1,11 +1,14 @@
 {
   "engine_version": "0.3.0",
-  "total_runs": 8,
-  "total_reels_generated": 7,
+  "total_runs": 9,
+  "total_reels_generated": 8,
   "used_video_ids": [
     "5m-waterproof-outdoor-usb-5v-argb-neon-rope-light",
     "apple-airpods-max-wireless-bluetooth-headphone",
     "baby-blanket",
+    "bpr-6-business-portable-recorder-spy-pen-camera",
+    "dahuya-2-mega-piksel-4-kamera-pakej",
+    "gopne-bhidio-rekord-korar-jony-botam-kamera",
     "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
     "instant-hot-water-tap-not-shawer",
     "instant-hot-water-tap-with-shower",
@@ -24,7 +27,7 @@
     "velvet-winter-shal"
   ],
   "niche_weights": {
-    "tech_gadgets": 1.55,
+    "tech_gadgets": 1.6,
     "fashion_winter": 1.15,
     "home_kitchen": 1.1,
     "mobile_audio": 1.1,
@@ -95,11 +98,19 @@
       "clips_used": 3,
       "avg_trend_score": 88.0,
       "reel_created": true
+    },
+    {
+      "timestamp": "2026-11-30T13:09:41.566736+00:00",
+      "mode": "store_product_reel",
+      "niche": "tech_gadgets",
+      "clips_used": 3,
+      "avg_trend_score": 88.0,
+      "reel_created": true
     }
   ],
   "next_video_tips_bn": [
-    "বর্তমান ডাটা অনুযায়ী 'tech_gadgets' ক্যাটাগরির ট্রেন্ড স্কোর সবচেয়ে শক্তিশালী (Weight: 1.55x)।",
-    "এখন পর্যন্ত 7টি রিলস জেনারেট ও 19টি সোর্স ক্লিপ ট্র্যাক হয়েছে—ডুপ্লিকেট ক্লিপ অটো-স্কিপ করা হচ্ছে।",
+    "বর্তমান ডাটা অনুযায়ী 'tech_gadgets' ক্যাটাগরির ট্রেন্ড স্কোর সবচেয়ে শক্তিশালী (Weight: 1.6x)।",
+    "এখন পর্যন্ত 8টি রিলস জেনারেট ও 22টি সোর্স ক্লিপ ট্র্যাক হয়েছে—ডুপ্লিকেট ক্লিপ অটো-স্কিপ করা হচ্ছে।",
     "৩–৪ সেকেন্ডের দ্রুত কাট (মাল্টি-ক্লিপ ম্যাশআপ) + পরিষ্কার দাম ও বাংলা হুক সর্বোচ্চ এনগেজমেন্ট দেয়।"
   ],
   "next_version_suggestions": [
@@ -116,5 +127,5 @@
       "feature": "Facebook Insights Engagement Feedback Loop (auto-reweight niches by real views/likes)"
     }
   ],
-  "last_updated": "2026-11-29T11:41:13.543095+00:00"
+  "last_updated": "2026-11-30T13:09:41.568716+00:00"
 }
