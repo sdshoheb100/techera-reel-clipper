@@ -1,27 +1,26 @@
 {
-  "generated_at": "2026-11-30T13:09:41.567322+00:00",
-  "current_season_bn": "শীতের শুরু (Early Winter)",
+  "generated_at": "2026-12-01T20:43:10.191152+00:00",
+  "current_season_bn": "ভরা শীত (Peak Winter)",
   "current_hot_products": [
-    "Hoodie & Winter Wear",
-    "Mini Room Heater",
-    "Electric Kettle & Hot Water Tap",
-    "Vacuum Flask"
-  ],
-  "current_strategy_bn": "শীতের আরাম ও ফ্যাশন — প্রথম ৩ সেকেন্ডে প্রোডাক্ট ইউজ ডেমো দেখান",
-  "next_30_days_season_bn": "ভরা শীত (Peak Winter)",
-  "next_30_days_predicted_products": [
     "Premium Hoodie Combo",
     "Room Heater & Geyser Tap",
     "Thermos Flask",
     "Smart Gadgets Gift"
   ],
-  "next_30_days_strategy_bn": "উইন্টার অফার ও কম্বো ডিল — দাম বড় ফন্টে হাইলাইট করুন",
+  "current_strategy_bn": "উইন্টার অফার ও কম্বো ডিল — দাম বড় ফন্টে হাইলাইট করুন",
+  "next_30_days_season_bn": "শীত ও নতুন বছর (Winter & New Year)",
+  "next_30_days_predicted_products": [
+    "Winter Jackets & Hoodies",
+    "Smart Watch & TWS",
+    "Desk & Study Gadgets"
+  ],
+  "next_30_days_strategy_bn": "নিউ ইয়ার ডিসকাউন্ট ও গিফট আইডিয়া ফোকাস করুন",
   "rising_niches": [
     {
       "niche": "tech_gadgets",
-      "learned_weight": 1.6,
+      "learned_weight": 1.65,
       "live_avg_score": 60.0,
-      "predicted_demand_index": 77.2
+      "predicted_demand_index": 78.3
     },
     {
       "niche": "fashion_winter",
