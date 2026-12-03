@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:43:10.191152+00:00",
+  "generated_at": "2026-12-03T01:49:50.366543+00:00",
   "current_season_bn": "ভরা শীত (Peak Winter)",
   "current_hot_products": [
     "Premium Hoodie Combo",
@@ -18,9 +18,9 @@
   "rising_niches": [
     {
       "niche": "tech_gadgets",
-      "learned_weight": 1.65,
+      "learned_weight": 1.7,
       "live_avg_score": 60.0,
-      "predicted_demand_index": 78.3
+      "predicted_demand_index": 79.4
     },
     {
       "niche": "fashion_winter",
