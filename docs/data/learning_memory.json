@@ -1,12 +1,13 @@
 {
   "engine_version": "0.3.0",
-  "total_runs": 11,
-  "total_reels_generated": 10,
+  "total_runs": 12,
+  "total_reels_generated": 11,
   "used_video_ids": [
     "5m-waterproof-outdoor-usb-5v-argb-neon-rope-light",
     "apple-airbuds-pro-2nd-gen-a-grade-master-copy-sada",
     "apple-airpods-max-wireless-bluetooth-headphone",
     "baby-blanket",
+    "bestwin-arabic-dial-premium-watch",
     "bpr-6-business-portable-recorder-spy-pen-camera",
     "dahuya-2-mega-piksel-4-kamera-pakej",
     "et-313-bluetooth-wireless-speaker-rgb-light-loud-sound",
@@ -20,8 +21,10 @@
     "millionare-sunglass",
     "multi-function-folding-washing-machine",
     "new-aura-arabic-watch-men-s-quartz-watch",
+    "new-aura-men-s-watch-with-arabic-numerals-matte-black",
     "olax-m100-power-bank-wifi-router",
     "olevs-9931g-watch-new-exclusive-design-quartz-siti-lok",
+    "olevs-watch-chamrar-belter-ghori",
     "one-plus-airpods-pro-bluetooth",
     "poedagar-613-luxury-stainless-steel-strap-watch",
     "poedagar-615-diamond-cut-watch-for-men-original",
@@ -33,7 +36,7 @@
     "velvet-winter-shal"
   ],
   "niche_weights": {
-    "tech_gadgets": 1.7,
+    "tech_gadgets": 1.75,
     "fashion_winter": 1.15,
     "home_kitchen": 1.1,
     "mobile_audio": 1.1,
@@ -128,11 +131,19 @@
       "clips_used": 3,
       "avg_trend_score": 88.0,
       "reel_created": true
+    },
+    {
+      "timestamp": "2026-12-04T04:00:56.821469+00:00",
+      "mode": "store_product_reel",
+      "niche": "tech_gadgets",
+      "clips_used": 3,
+      "avg_trend_score": 88.0,
+      "reel_created": true
     }
   ],
   "next_video_tips_bn": [
-    "বর্তমান ডাটা অনুযায়ী 'tech_gadgets' ক্যাটাগরির ট্রেন্ড স্কোর সবচেয়ে শক্তিশালী (Weight: 1.7x)।",
-    "এখন পর্যন্ত 10টি রিলস জেনারেট ও 28টি সোর্স ক্লিপ ট্র্যাক হয়েছে—ডুপ্লিকেট ক্লিপ অটো-স্কিপ করা হচ্ছে।",
+    "বর্তমান ডাটা অনুযায়ী 'tech_gadgets' ক্যাটাগরির ট্রেন্ড স্কোর সবচেয়ে শক্তিশালী (Weight: 1.75x)।",
+    "এখন পর্যন্ত 11টি রিলস জেনারেট ও 31টি সোর্স ক্লিপ ট্র্যাক হয়েছে—ডুপ্লিকেট ক্লিপ অটো-স্কিপ করা হচ্ছে।",
     "৩–৪ সেকেন্ডের দ্রুত কাট (মাল্টি-ক্লিপ ম্যাশআপ) + পরিষ্কার দাম ও বাংলা হুক সর্বোচ্চ এনগেজমেন্ট দেয়।"
   ],
   "next_version_suggestions": [
@@ -149,5 +160,5 @@
       "feature": "Facebook Insights Engagement Feedback Loop (auto-reweight niches by real views/likes)"
     }
   ],
-  "last_updated": "2026-12-03T01:49:50.367755+00:00"
+  "last_updated": "2026-12-04T04:00:56.822850+00:00"
 }

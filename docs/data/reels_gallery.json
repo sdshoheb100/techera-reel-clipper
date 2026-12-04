@@ -1,5 +1,19 @@
 [
   {
+    "filename": "reel_20261204_040056.mp4",
+    "rel_url": "./reels/reel_20261204_040056.mp4",
+    "title": "Olevs Watch + Bestwin Arabic Dial Premium Watch",
+    "niche": "all",
+    "duration_seconds": 10.5,
+    "size_mb": 1.4,
+    "products": [
+      "Olevs Watch",
+      "Bestwin Arabic Dial Premium Watch",
+      "Millionare Sunglass"
+    ],
+    "created_at": "2026-12-04T04:00:56.821131+00:00"
+  },
+  {
     "filename": "reel_20261203_014950.mp4",
     "rel_url": "./reels/reel_20261203_014950.mp4",
     "title": "Apple Airbuds Pro 2nd Gen A Grade Ma + Poedagar 615 Diamond Cut Watch For M",
@@ -68,15 +82,5 @@
       "Premium Solid Color Pullover Hoodie "
     ],
     "created_at": "2026-11-28T11:29:19.637902+00:00"
-  },
-  {
-    "filename": "reel_20261127_190731.mp4",
-    "rel_url": "./reels/reel_20261127_190731.mp4",
-    "title": "Winter Jacket Collection",
-    "niche": "all",
-    "duration_seconds": 7.7,
-    "size_mb": 0.69,
-    "products": [],
-    "created_at": "2026-11-27T19:07:31.276172+00:00"
   }
 ]
