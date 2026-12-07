@@ -1,7 +1,7 @@
 {
   "engine_version": "0.3.0",
-  "total_runs": 14,
-  "total_reels_generated": 13,
+  "total_runs": 15,
+  "total_reels_generated": 14,
   "used_video_ids": [
     "5m-waterproof-outdoor-usb-5v-argb-neon-rope-light",
     "apple-airbuds-pro-2nd-gen-a-grade-master-copy-sada",
@@ -13,6 +13,7 @@
     "dahuya-2-mega-piksel-4-kamera-pakej",
     "dahuya-2-mega-piksel-8-kamera-pakej",
     "et-313-bluetooth-wireless-speaker-rgb-light-loud-sound",
+    "fs-mart-380-pro-e27-360-degree-1080p-wireless-home-security-ip-camera",
     "fs-mart-v-380-pro-e27-360-degree-1080p-wireless-home-security-ip-camera",
     "gopne-bhidio-rekord-korar-jony-botam-kamera",
     "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
@@ -32,6 +33,7 @@
     "plastic-black-safetynet-wifi-hidden-charger-camera-usb-wall-charger-adapter",
     "poedagar-613-luxury-stainless-steel-strap-watch",
     "poedagar-615-diamond-cut-watch-for-men-original",
+    "portable-folding-electric-kettle",
     "r36s-all-in-one-handheld-gaming-console",
     "siren-alarm-lock-for-security",
     "solar-interaction-wall-lamp",
@@ -39,10 +41,11 @@
     "table-clock-wi-fi-night-vision-hidden-camera",
     "ultrapods-pro-bluetooth-headphones",
     "vacuum-flask-set-500ml",
-    "velvet-winter-shal"
+    "velvet-winter-shal",
+    "vintage-glasses-men-women"
   ],
   "niche_weights": {
-    "tech_gadgets": 1.85,
+    "tech_gadgets": 1.9,
     "fashion_winter": 1.15,
     "home_kitchen": 1.1,
     "mobile_audio": 1.1,
@@ -161,11 +164,19 @@
       "clips_used": 3,
       "avg_trend_score": 88.0,
       "reel_created": true
+    },
+    {
+      "timestamp": "2026-12-07T12:53:16.207739+00:00",
+      "mode": "store_product_reel",
+      "niche": "tech_gadgets",
+      "clips_used": 3,
+      "avg_trend_score": 88.0,
+      "reel_created": true
     }
   ],
   "next_video_tips_bn": [
-    "বর্তমান ডাটা অনুযায়ী 'tech_gadgets' ক্যাটাগরির ট্রেন্ড স্কোর সবচেয়ে শক্তিশালী (Weight: 1.85x)।",
-    "এখন পর্যন্ত 13টি রিলস জেনারেট ও 37টি সোর্স ক্লিপ ট্র্যাক হয়েছে—ডুপ্লিকেট ক্লিপ অটো-স্কিপ করা হচ্ছে।",
+    "বর্তমান ডাটা অনুযায়ী 'tech_gadgets' ক্যাটাগরির ট্রেন্ড স্কোর সবচেয়ে শক্তিশালী (Weight: 1.9x)।",
+    "এখন পর্যন্ত 14টি রিলস জেনারেট ও 40টি সোর্স ক্লিপ ট্র্যাক হয়েছে—ডুপ্লিকেট ক্লিপ অটো-স্কিপ করা হচ্ছে।",
     "৩–৪ সেকেন্ডের দ্রুত কাট (মাল্টি-ক্লিপ ম্যাশআপ) + পরিষ্কার দাম ও বাংলা হুক সর্বোচ্চ এনগেজমেন্ট দেয়।"
   ],
   "next_version_suggestions": [
@@ -182,5 +193,5 @@
       "feature": "Facebook Insights Engagement Feedback Loop (auto-reweight niches by real views/likes)"
     }
   ],
-  "last_updated": "2026-12-06T11:34:03.955647+00:00"
+  "last_updated": "2026-12-07T12:53:16.209741+00:00"
 }
