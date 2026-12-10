@@ -1,5 +1,19 @@
 [
   {
+    "filename": "reel_20261210_175311.mp4",
+    "rel_url": "./reels/reel_20261210_175311.mp4",
+    "title": "Mini Portable Room Heater + Medina Rechargeable Breast Pump",
+    "niche": "all",
+    "duration_seconds": 10.5,
+    "size_mb": 1.66,
+    "products": [
+      "Mini Portable Room Heater",
+      "Medina Rechargeable Breast Pump",
+      "FUGETSU Rechargeable Womens Trimmer"
+    ],
+    "created_at": "2026-12-10T17:53:11.846101+00:00"
+  },
+  {
     "filename": "reel_20261209_160804.mp4",
     "rel_url": "./reels/reel_20261209_160804.mp4",
     "title": "Prestige Electric Kettle  2 Liter + Luxury Rolex Datejust Diamond Bezel ",
@@ -68,19 +82,5 @@
       "Kemei Kemei KM-026"
     ],
     "created_at": "2026-12-05T11:38:53.476404+00:00"
-  },
-  {
-    "filename": "reel_20261204_040056.mp4",
-    "rel_url": "./reels/reel_20261204_040056.mp4",
-    "title": "Olevs Watch + Bestwin Arabic Dial Premium Watch",
-    "niche": "all",
-    "duration_seconds": 10.5,
-    "size_mb": 1.4,
-    "products": [
-      "Olevs Watch",
-      "Bestwin Arabic Dial Premium Watch",
-      "Millionare Sunglass"
-    ],
-    "created_at": "2026-12-04T04:00:56.821131+00:00"
   }
 ]
