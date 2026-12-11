@@ -1,5 +1,19 @@
 [
   {
+    "filename": "reel_20261211_191108.mp4",
+    "rel_url": "./reels/reel_20261211_191108.mp4",
+    "title": "H8 Night Vision Power Bank WiFi HD C + STEREO True Wireless Earphones",
+    "niche": "all",
+    "duration_seconds": 10.5,
+    "size_mb": 1.05,
+    "products": [
+      "H8 Night Vision Power Bank WiFi HD C",
+      "STEREO True Wireless Earphones",
+      "Poedagar Capple Watch ( )"
+    ],
+    "created_at": "2026-12-11T19:11:08.807297+00:00"
+  },
+  {
     "filename": "reel_20261210_175311.mp4",
     "rel_url": "./reels/reel_20261210_175311.mp4",
     "title": "Mini Portable Room Heater + Medina Rechargeable Breast Pump",
@@ -68,19 +82,5 @@
       "Dahuya 2 Mega Piksel 8 Kamera Pakej"
     ],
     "created_at": "2026-12-06T11:34:03.952216+00:00"
-  },
-  {
-    "filename": "reel_20261205_113853.mp4",
-    "rel_url": "./reels/reel_20261205_113853.mp4",
-    "title": "Champion PTZ Single Lens Bulb Wifi I + Table Clock Wi-Fi Night Vision Hidde",
-    "niche": "all",
-    "duration_seconds": 10.5,
-    "size_mb": 1.12,
-    "products": [
-      "Champion PTZ Single Lens Bulb Wifi I",
-      "Table Clock Wi-Fi Night Vision Hidde",
-      "Kemei Kemei KM-026"
-    ],
-    "created_at": "2026-12-05T11:38:53.476404+00:00"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "engine_version": "0.3.0",
-  "total_runs": 18,
-  "total_reels_generated": 17,
+  "total_runs": 19,
+  "total_reels_generated": 18,
   "used_video_ids": [
     "5m-waterproof-outdoor-usb-5v-argb-neon-rope-light",
     "apple-airbuds-pro-2nd-gen-a-grade-master-copy-sada",
@@ -18,6 +18,7 @@
     "fs-mart-v-380-pro-e27-360-degree-1080p-wireless-home-security-ip-camera",
     "fugetsu-rechargeable-women-s-trimmer",
     "gopne-bhidio-rekord-korar-jony-botam-kamera",
+    "h8-night-vision-power-bank-wifi-hd-camera",
     "hoco-eq24-bluetooth-headphone",
     "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
     "instant-hot-water-tap-not-shawer",
@@ -40,12 +41,14 @@
     "plastic-black-safetynet-wifi-hidden-charger-camera-usb-wall-charger-adapter",
     "poedagar-613-luxury-stainless-steel-strap-watch",
     "poedagar-615-diamond-cut-watch-for-men-original",
+    "poedagar-capple-watch-batarplay-lok",
     "portable-folding-electric-kettle",
     "prestige-electric-kettle-2-liter",
     "q59-cyxg-tws-earbuds-wireless",
     "r36s-all-in-one-handheld-gaming-console",
     "siren-alarm-lock-for-security",
     "solar-interaction-wall-lamp",
+    "stereo-true-wireless-earphones",
     "sticky-ear-cleaner",
     "table-clock-wi-fi-night-vision-hidden-camera",
     "ultrapods-pro-bluetooth-headphones",
@@ -205,11 +208,19 @@
       "clips_used": 3,
       "avg_trend_score": 88.0,
       "reel_created": true
+    },
+    {
+      "timestamp": "2026-12-11T19:11:08.807642+00:00",
+      "mode": "store_product_reel",
+      "niche": "tech_gadgets",
+      "clips_used": 3,
+      "avg_trend_score": 88.0,
+      "reel_created": true
     }
   ],
   "next_video_tips_bn": [
     "বর্তমান ডাটা অনুযায়ী 'tech_gadgets' ক্যাটাগরির ট্রেন্ড স্কোর সবচেয়ে শক্তিশালী (Weight: 2.0x)।",
-    "এখন পর্যন্ত 17টি রিলস জেনারেট ও 49টি সোর্স ক্লিপ ট্র্যাক হয়েছে—ডুপ্লিকেট ক্লিপ অটো-স্কিপ করা হচ্ছে।",
+    "এখন পর্যন্ত 18টি রিলস জেনারেট ও 52টি সোর্স ক্লিপ ট্র্যাক হয়েছে—ডুপ্লিকেট ক্লিপ অটো-স্কিপ করা হচ্ছে।",
     "৩–৪ সেকেন্ডের দ্রুত কাট (মাল্টি-ক্লিপ ম্যাশআপ) + পরিষ্কার দাম ও বাংলা হুক সর্বোচ্চ এনগেজমেন্ট দেয়।"
   ],
   "next_version_suggestions": [
@@ -226,5 +237,5 @@
       "feature": "Facebook Insights Engagement Feedback Loop (auto-reweight niches by real views/likes)"
     }
   ],
-  "last_updated": "2026-12-10T17:53:11.850736+00:00"
+  "last_updated": "2026-12-11T19:11:08.808164+00:00"
 }
