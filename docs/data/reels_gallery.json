@@ -1,5 +1,19 @@
 [
   {
+    "filename": "reel_20261214_184659.mp4",
+    "rel_url": "./reels/reel_20261214_184659.mp4",
+    "title": "New Aura Arabic Watch Men's Quartz W + Speed-X IP Camera 2MP + 2MP HD Dual ",
+    "niche": "all",
+    "duration_seconds": 10.5,
+    "size_mb": 1.91,
+    "products": [
+      "New Aura Arabic Watch Men's Quartz W",
+      "Speed-X IP Camera 2MP + 2MP HD Dual ",
+      "Prestige Electric Kettle"
+    ],
+    "created_at": "2026-12-14T18:46:59.458625+00:00"
+  },
+  {
     "filename": "reel_20261213_171219.mp4",
     "rel_url": "./reels/reel_20261213_171219.mp4",
     "title": "Rechargeable Electric Garlic Machine + Horizon Electric Hot Water Shower on",
@@ -68,19 +82,5 @@
       "Olevs 9931 Couple Watch Set    ( )"
     ],
     "created_at": "2026-12-09T16:08:04.077404+00:00"
-  },
-  {
-    "filename": "reel_20261208_140252.mp4",
-    "rel_url": "./reels/reel_20261208_140252.mp4",
-    "title": "Q59 CYXG TWS Earbuds Wireless + CYXG Q1 Wireless 5.49 True Wireless ",
-    "niche": "all",
-    "duration_seconds": 10.5,
-    "size_mb": 1.23,
-    "products": [
-      "Q59 CYXG TWS Earbuds Wireless",
-      "CYXG Q1 Wireless 5.49 True Wireless ",
-      "Hoco EQ24 Bluetooth Headphone"
-    ],
-    "created_at": "2026-12-08T14:02:52.056930+00:00"
   }
 ]
