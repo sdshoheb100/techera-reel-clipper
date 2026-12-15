@@ -1,5 +1,19 @@
 [
   {
+    "filename": "reel_20261215_224814.mp4",
+    "rel_url": "./reels/reel_20261215_224814.mp4",
+    "title": "Apple Airpods Pro + Binbond 1236 For Man Watch   ( )",
+    "niche": "all",
+    "duration_seconds": 10.5,
+    "size_mb": 1.69,
+    "products": [
+      "Apple Airpods Pro",
+      "Binbond 1236 For Man Watch   ( )",
+      "Binbond Capple Watch"
+    ],
+    "created_at": "2026-12-15T22:48:14.088149+00:00"
+  },
+  {
     "filename": "reel_20261214_184659.mp4",
     "rel_url": "./reels/reel_20261214_184659.mp4",
     "title": "New Aura Arabic Watch Men's Quartz W + Speed-X IP Camera 2MP + 2MP HD Dual ",
@@ -68,19 +82,5 @@
       "FUGETSU Rechargeable Womens Trimmer"
     ],
     "created_at": "2026-12-10T17:53:11.846101+00:00"
-  },
-  {
-    "filename": "reel_20261209_160804.mp4",
-    "rel_url": "./reels/reel_20261209_160804.mp4",
-    "title": "Prestige Electric Kettle  2 Liter + Luxury Rolex Datejust Diamond Bezel ",
-    "niche": "all",
-    "duration_seconds": 10.5,
-    "size_mb": 2.53,
-    "products": [
-      "Prestige Electric Kettle  2 Liter",
-      "Luxury Rolex Datejust Diamond Bezel ",
-      "Olevs 9931 Couple Watch Set    ( )"
-    ],
-    "created_at": "2026-12-09T16:08:04.077404+00:00"
   }
 ]
