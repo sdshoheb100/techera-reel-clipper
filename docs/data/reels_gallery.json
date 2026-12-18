@@ -1,5 +1,19 @@
 [
   {
+    "filename": "reel_20261218_091741.mp4",
+    "rel_url": "./reels/reel_20261218_091741.mp4",
+    "title": "Mini Portable Room Heater + Vivo Bluetooth Headphone Pro",
+    "niche": "all",
+    "duration_seconds": 10.5,
+    "size_mb": 1.14,
+    "products": [
+      "Mini Portable Room Heater",
+      "Vivo Bluetooth Headphone Pro",
+      "Apple Airbuds Pro 2nd Gen A Grade Ma"
+    ],
+    "created_at": "2026-12-18T09:17:41.632826+00:00"
+  },
+  {
     "filename": "reel_20261217_092605.mp4",
     "rel_url": "./reels/reel_20261217_092605.mp4",
     "title": "Premium Solid Color Pullover Hoodie  + H8 Night Vision Power Bank WiFi HD C",
@@ -68,19 +82,5 @@
       "W8 HD Video Shooting Pen camera"
     ],
     "created_at": "2026-12-13T17:12:19.160158+00:00"
-  },
-  {
-    "filename": "reel_20261212_175356.mp4",
-    "rel_url": "./reels/reel_20261212_175356.mp4",
-    "title": "Poedagar 996 Luxury Man Watch Origin + Q70 Wireless 5.49 Extra Bass Bluetoo",
-    "niche": "all",
-    "duration_seconds": 10.5,
-    "size_mb": 1.46,
-    "products": [
-      "Poedagar 996 Luxury Man Watch Origin",
-      "Q70 Wireless 5.49 Extra Bass Bluetoo",
-      "Vivo Bluetooth Headphone Pro"
-    ],
-    "created_at": "2026-12-12T17:53:56.180941+00:00"
   }
 ]
