@@ -1,5 +1,19 @@
 [
   {
+    "filename": "reel_20261219_085844.mp4",
+    "rel_url": "./reels/reel_20261219_085844.mp4",
+    "title": "FUGETSU Rechargeable Womens Trimmer + Prestige Electric Kettle  2 Liter",
+    "niche": "all",
+    "duration_seconds": 10.5,
+    "size_mb": 2.1,
+    "products": [
+      "FUGETSU Rechargeable Womens Trimmer",
+      "Prestige Electric Kettle  2 Liter",
+      "Rechargeable Electric Garlic Machine"
+    ],
+    "created_at": "2026-12-19T08:58:44.354787+00:00"
+  },
+  {
     "filename": "reel_20261218_091741.mp4",
     "rel_url": "./reels/reel_20261218_091741.mp4",
     "title": "Mini Portable Room Heater + Vivo Bluetooth Headphone Pro",
@@ -68,19 +82,5 @@
       "Prestige Electric Kettle"
     ],
     "created_at": "2026-12-14T18:46:59.458625+00:00"
-  },
-  {
-    "filename": "reel_20261213_171219.mp4",
-    "rel_url": "./reels/reel_20261213_171219.mp4",
-    "title": "Rechargeable Electric Garlic Machine + Horizon Electric Hot Water Shower on",
-    "niche": "all",
-    "duration_seconds": 10.5,
-    "size_mb": 1.45,
-    "products": [
-      "Rechargeable Electric Garlic Machine",
-      "Horizon Electric Hot Water Shower on",
-      "W8 HD Video Shooting Pen camera"
-    ],
-    "created_at": "2026-12-13T17:12:19.160158+00:00"
   }
 ]
