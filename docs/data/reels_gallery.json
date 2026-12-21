@@ -1,5 +1,19 @@
 [
   {
+    "filename": "reel_20261221_101536.mp4",
+    "rel_url": "./reels/reel_20261221_101536.mp4",
+    "title": "Prestige Electric Kettle  2 Liter + Portable Folding Electric Kettle",
+    "niche": "all",
+    "duration_seconds": 10.5,
+    "size_mb": 1.74,
+    "products": [
+      "Prestige Electric Kettle  2 Liter",
+      "Portable Folding Electric Kettle",
+      "Rechargeable Electric Garlic Machine"
+    ],
+    "created_at": "2026-12-21T10:15:36.796850+00:00"
+  },
+  {
     "filename": "reel_20261220_090823.mp4",
     "rel_url": "./reels/reel_20261220_090823.mp4",
     "title": "Velvet Winter Shal + Premium Solid Color Pullover Hoodie ",
@@ -68,19 +82,5 @@
       "Poedagar 996 Luxury Man Watch Origin"
     ],
     "created_at": "2026-12-16T14:03:31.162548+00:00"
-  },
-  {
-    "filename": "reel_20261215_224814.mp4",
-    "rel_url": "./reels/reel_20261215_224814.mp4",
-    "title": "Apple Airpods Pro + Binbond 1236 For Man Watch   ( )",
-    "niche": "all",
-    "duration_seconds": 10.5,
-    "size_mb": 1.69,
-    "products": [
-      "Apple Airpods Pro",
-      "Binbond 1236 For Man Watch   ( )",
-      "Binbond Capple Watch"
-    ],
-    "created_at": "2026-12-15T22:48:14.088149+00:00"
   }
 ]
