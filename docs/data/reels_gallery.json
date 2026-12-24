@@ -1,5 +1,19 @@
 [
   {
+    "filename": "reel_20261224_095803.mp4",
+    "rel_url": "./reels/reel_20261224_095803.mp4",
+    "title": "Poedagar 996 Luxury Man Watch Origin + Portable Folding Electric Kettle",
+    "niche": "all",
+    "duration_seconds": 10.5,
+    "size_mb": 1.48,
+    "products": [
+      "Poedagar 996 Luxury Man Watch Origin",
+      "Portable Folding Electric Kettle",
+      "Sticky Ear Cleaner"
+    ],
+    "created_at": "2026-12-24T09:58:03.991438+00:00"
+  },
+  {
     "filename": "reel_20261223_094237.mp4",
     "rel_url": "./reels/reel_20261223_094237.mp4",
     "title": "Prestige Electric Kettle + Portable Electric Kettle",
@@ -68,19 +82,5 @@
       "Rechargeable Electric Garlic Machine"
     ],
     "created_at": "2026-12-19T08:58:44.354787+00:00"
-  },
-  {
-    "filename": "reel_20261218_091741.mp4",
-    "rel_url": "./reels/reel_20261218_091741.mp4",
-    "title": "Mini Portable Room Heater + Vivo Bluetooth Headphone Pro",
-    "niche": "all",
-    "duration_seconds": 10.5,
-    "size_mb": 1.14,
-    "products": [
-      "Mini Portable Room Heater",
-      "Vivo Bluetooth Headphone Pro",
-      "Apple Airbuds Pro 2nd Gen A Grade Ma"
-    ],
-    "created_at": "2026-12-18T09:17:41.632826+00:00"
   }
 ]
