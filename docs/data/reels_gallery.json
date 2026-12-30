@@ -1,5 +1,19 @@
 [
   {
+    "filename": "reel_20261230_102654.mp4",
+    "rel_url": "./reels/reel_20261230_102654.mp4",
+    "title": "New Aura Men's Watch with Arabic Num + Mini Portable Room Heater",
+    "niche": "all",
+    "duration_seconds": 10.5,
+    "size_mb": 1.26,
+    "products": [
+      "New Aura Men's Watch with Arabic Num",
+      "Mini Portable Room Heater",
+      "Sticky Ear Cleaner"
+    ],
+    "created_at": "2026-12-30T10:26:54.822566+00:00"
+  },
+  {
     "filename": "reel_20261229_103732.mp4",
     "rel_url": "./reels/reel_20261229_103732.mp4",
     "title": "Bestwin Arabic Dial Premium Watch + Poedagar 996 Luxury Man Watch Origin",
@@ -68,19 +82,5 @@
       "STEREO True Wireless Earphones"
     ],
     "created_at": "2026-12-25T10:00:37.770418+00:00"
-  },
-  {
-    "filename": "reel_20261224_095803.mp4",
-    "rel_url": "./reels/reel_20261224_095803.mp4",
-    "title": "Poedagar 996 Luxury Man Watch Origin + Portable Folding Electric Kettle",
-    "niche": "all",
-    "duration_seconds": 10.5,
-    "size_mb": 1.48,
-    "products": [
-      "Poedagar 996 Luxury Man Watch Origin",
-      "Portable Folding Electric Kettle",
-      "Sticky Ear Cleaner"
-    ],
-    "created_at": "2026-12-24T09:58:03.991438+00:00"
   }
 ]
