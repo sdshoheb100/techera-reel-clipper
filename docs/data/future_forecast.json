@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-31T10:24:44.663112+00:00",
-  "current_season_bn": "ভরা শীত (Peak Winter)",
+  "generated_at": "2027-01-01T10:49:38.905710+00:00",
+  "current_season_bn": "শীত ও নতুন বছর (Winter & New Year)",
   "current_hot_products": [
-    "Premium Hoodie Combo",
-    "Room Heater & Geyser Tap",
-    "Thermos Flask",
-    "Smart Gadgets Gift"
-  ],
-  "current_strategy_bn": "উইন্টার অফার ও কম্বো ডিল — দাম বড় ফন্টে হাইলাইট করুন",
-  "next_30_days_season_bn": "শীত ও নতুন বছর (Winter & New Year)",
-  "next_30_days_predicted_products": [
     "Winter Jackets & Hoodies",
     "Smart Watch & TWS",
     "Desk & Study Gadgets"
   ],
-  "next_30_days_strategy_bn": "নিউ ইয়ার ডিসকাউন্ট ও গিফট আইডিয়া ফোকাস করুন",
+  "current_strategy_bn": "নিউ ইয়ার ডিসকাউন্ট ও গিফট আইডিয়া ফোকাস করুন",
+  "next_30_days_season_bn": "বসন্ত ও ভ্যালেন্টাইন (Spring)",
+  "next_30_days_predicted_products": [
+    "Smart Watch",
+    "TWS Earbuds",
+    "Sunglasses & Fashion",
+    "Gift Combos"
+  ],
+  "next_30_days_strategy_bn": "কাপল গিফট ও স্টাইলিশ অ্যাক্সেসরিজ ক্লিপ বানান",
   "rising_niches": [
     {
       "niche": "tech_gadgets",
